@@ -13,3 +13,10 @@
  
  *NOTE: The generated configuration items will be parsed into a readable command format (numbers, special character, etc. will be removed)*
  **WARNING: Changing the number of words in a command may introduce issues with the game**
+
+
+### Screenshots
+
+<img src="https://github.com/darmuh/YAPYAP_SpellCustomizer/blob/master/images/book1.jpg?raw=true" width="100%">
+<img src="https://github.com/darmuh/YAPYAP_SpellCustomizer/blob/master/images/book2.jpg?raw=true" width="100%">
+<img src="https://github.com/darmuh/YAPYAP_SpellCustomizer/blob/master/images/book3.jpg?raw=true" width="100%">
