@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <AssemblyName>com.github.darmuh.SpellCustomizer</AssemblyName>
+    <AssemblyTitle>SpellCustomizer</AssemblyTitle>
+    <Version>0.1.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="com.github.darmuh.yaplocalizer">
+      <HintPath>..\..\..\YapLocalizer\artifacts\bin\YapLocalizer\release\com.github.darmuh.yaplocalizer.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+  </ItemGroup>
+
+</Project>
