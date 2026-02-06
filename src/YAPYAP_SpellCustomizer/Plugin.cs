@@ -1,5 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
+﻿using System.Collections.Generic;
 using System.IO;
 using System.Reflection;
 using BepInEx;
@@ -11,11 +10,11 @@ using YAPYAP;
 
 namespace SpellCustomizer;
 
+[BepInDependency("com.github.darmuh.yaplocalizer")]
 [BepInAutoPlugin]
 public partial class Plugin : BaseUnityPlugin
 {
     internal static ManualLogSource Log { get; private set; } = null!;
-    //internal static Dictionary<ModLocalizedPhrase, ConfigEntry<string>> GeneratedEntries = [];
     internal static ConfigFile ModConfig { get; private set; } = null!;
     internal static ConfigEntry<bool> RemoveOrphans { get; private set; } = null!;
 
@@ -37,10 +36,6 @@ public partial class Plugin : BaseUnityPlugin
             Localizer.UpdateEntry(stringEntry);
         }
     }
-
-    
-
-    //VoiceManager.GetLocalisationFilePath
 
     [HarmonyPatch(typeof(VoiceManager), nameof(VoiceManager.LoadLocalisationData))]
     public class VoskSpeechStart

@@ -1,31 +1,15 @@
-# YAPYAP_SpellCustomizer
+# YAPYAP Spell Customizer
 
-Describe your project here!
+**Add custom localizations for any spell in any language!**
 
-## Template Instructions
+- This mod reads YAPYAP's localization keys and generates localization configurations for each language that YAPYAP has a localization for.
+- The configuration items are then handed to [YapLocalizer](https://github.com/darmuh/YapLocalizer) in order to override the localization.
+- See Configuration Options setting on setup options.
 
-You can remove this section after you've set up your project.
+### Configuration Options
 
-Next steps:
-
-- Create a copy of the `Config.Build.user.props.template` file and name it `Config.Build.user.props`
-  - This will automate copying your plugin assembly to `BepInEx/plugins/`
-  - Configure the paths to point to your game path and your `BepInEx/plugins/`
-  - Game assembly references should work if the path to the game is valid
-- Search `TODO` in the whole project to see what you should configure or modify
-
-### Thunderstore Packaging
-
-This template comes with Thunderstore packaging built-in, using [TCLI](<https://github.com/thunderstore-io/thunderstore-cli>).
-
-You can build Thunderstore packages by building with release configuration:
-
-```sh
-dotnet build -c Release -v d
-```
-
-> [!NOTE]  
-> You can learn about different build options with `dotnet build --help`.  
-> `-c` is short for `--configuration` and `-v d` is `--verbosity detailed`.
-
-The built package will be found at `artifacts/thunderstore/`.
+ - ``Generate <LANGUAGE> Config Section`` This configuration item determines whether the configuration section containing the specified language's keys is created (and subsequent configuration items).
+ - ``Remove Orphaned Entries`` When this configuration item is enabled, old configs that are not in use will be deleted during the next configuration generation.
+ 
+ *NOTE: The generated configuration items will be parsed into a readable command format (numbers, special character, etc. will be removed)*
+ **WARNING: Changing the number of words in a command may introduce issues with the game**

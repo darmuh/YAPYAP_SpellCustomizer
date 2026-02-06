@@ -6,9 +6,9 @@ repository = "https://thunderstore.io"
 
 [package]
 namespace = "darmuh"
-name = "YAPYAP_SpellCustomizer"
-description = "TODO: Fill in short mod description."
-websiteUrl = "" # TODO: Add a link to your mod repository here (optional)
+name = "SpellCustomizer"
+description = "Add custom localizations for any spell in any language!"
+websiteUrl = "https://github.com/darmuh/YAPYAP_SpellCustomizer"
 containsNsfwContent = false
 
 [package.dependencies]
@@ -41,4 +41,4 @@ communities = [ "yapyap", ]
 [publish.categories]
 # See categories at:
 # https://thunderstore.io/api/experimental/community/yapyap/category/
-yapyap = [ "mods", ]
+yapyap = [ "mods", "tools", "misc", ]
