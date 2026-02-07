@@ -21,7 +21,7 @@ readme = "../../README.md"
 outdir = "../../artifacts/thunderstore/"
 
 [[build.copy]]
-source = "../../artifacts/bin/YAPYAP_SpellCustomizer/release/com.github.darmuh.SpellCustomizer.dll"
+source = "../../artifacts/bin/SpellCustomizer/release/com.github.darmuh.SpellCustomizer.dll"
 target = "plugins/"
 
 [[build.copy]]
